@@ -180,7 +180,8 @@ This addon library is useful for different types of users. It supports both begi
 - [Explore All Elementor Addons](https://spexoaddons.com/widgets/)
 - [Spexo Official Website](https://spexoaddons.com)
 - [Browse WooCommerce Elementor Addons](https://spexoaddons.com/widgets/woocommerce-elementor-addons/)
-- [Elementor Templates Library](https://spexoaddons.com/templates/)
+- [Elementor Templates Library](https://spexoaddons.com/spexo-elementor-theme/)
+- [Best Elementor Addons](https://spexoaddons.com/blog/best-elementor-addons/)
 
 ---
 
