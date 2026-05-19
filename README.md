@@ -194,8 +194,10 @@ Yes, all widgets follow clean structure and fast loading practices.
 - [Explore all Elementor addons](https://spexoaddons.com/widgets/)
 - [Visit Spexo website](https://spexoaddons.com)
 - [Browse WooCommerce addons](https://spexoaddons.com/widgets/woocommerce-elementor-addons/)
-- [View Elementor templates](https://spexoaddons.com/spexo-elementor-theme/)
+- [Free Elementor template kits](https://spexoaddons.com/templates/)
+- [View Elementor Theme](https://spexoaddons.com/spexo-elementor-theme/)
 - [Read Best Elementor addons guide](https://spexoaddons.com/blog/best-elementor-addons/)
+- [Download Spexo Addons from WordPress.org](https://wordpress.org/plugins/sastra-essential-addons-for-elementor/)
 
 ---
 
